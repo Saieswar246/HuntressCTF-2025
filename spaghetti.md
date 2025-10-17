@@ -139,7 +139,7 @@ print(flag)
 ```
 
 
-And 'MEMEMAN' flag is clearly visible from decodding the Fonatoz strings
+And 'MEMEMAN' flag is clearly visible from decoding the Fonatoz strings
 ---
 
 
